@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGcxBWQeELeDJ6b8tPCIN7YNwq61NYvXoRfg&s">
+<link rel="apple-touch-icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGcxBWQeELeDJ6b8tPCIN7YNwq61NYvXoRfg&s">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía para vender en Vinted</title>
+
+<style>
+:root {
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --primary: #0b8f7b;
+  --text: #1f2937;
+  --muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 2.4rem;
+  margin: 0;
+}
+
+.header p {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 26px;
+  margin-bottom: 26px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.06);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.section-title h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  color: var(--primary);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+.tip {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: #ecfdf5;
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.icon,
+.icon-img {
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0b8f7b; /* color para SVG */
+}
+
+.icon-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h1>Guía para vender en Vinted <a href="https://www.vinted.es" target="_blank" class="icon-img">
+  <img src="data:image/png;base64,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" alt="Vinted">
+</a></h1> 
+
+<a href="https://t.me/joelxd18"><p>By Joel Ramos.</p></a>
+    
+  </div>
+
+  <!-- PROVEEDOR -->
+  <div class="card">
+    <div class="section-title">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 9l9-6 9 6"/>
+        <path d="M4 10v10h16V10"/>
+        <path d="M9 20v-6h6v6"/>
+      </svg>
+      <h2>Proveedor (comprar productos)</h2>
+    </div>
+
+    <ul>
+      <li>Debes tener en cuenta el precio del producto (contando con los 5€ de envio) y ademas ver por cuanto se venden en vinted. </li>
+      <li>Que haya productos a 50€ no significa que no puedas venderlos a 80€. Las fotos lo son TODO.</li>
+      <li>Escribeme si quieres saber por cuanto vender un producto.</li>
+      <hr>
+      <h2>Aplicaciones donde comprar</h2>
+      <li><a href="https://apps.apple.com/es/app/hacoo-discovering-inspiring/id1399907836" target="_blank" class="icon-img">
+        <img src="https://play-lh.googleusercontent.com/53tDP-v9RM2CzjAPkLPFaTjEf5ycC0druCNqYeAhe-8mA_zLDrPv21Kj-bwxfui7dcc=w240-h480-rw" alt="hacoo"> 
+        <h2>Hacoo</h2></a></li>
+        <li>En Hacoo vas a encontrar sobre todo ropa. Chandal, vaqueros, botas, chaquetas, sudaderas, conjuntos, etc.. Pero aqui no hay nada de Nike, Jordan o Adidas. Esto se vende en una aplicacion a parte que te mostrare despues.</li>
+        <li><h3>Tutorial para comprar en Hacoo</h3></li>
+        <li>En hacoo no encontraremos los productos segun abramos la aplicacion por motivos de copyright. Los productos estan ocultos, al igual que los logos estan censurados en los productos pero luego si que vienen con los logos. Para encontrar los productos debemos usar telegram y unirnos a este <a href="https://t.me/linksbladefinds">grupo</a>. Aqui se publican todos los productos con fotos reales de como llegan y ademas te dejan un link del producto. Cuando pulses el link, este te abrira la aplicacion y te llevara a ese producto. Despues lo puedes añadir a la cesta o comprarlo desde ahi. Yo recomiendo hacer pedidos de 2-4 productos para no desperdiciar el envio.</li>
+        <a href="https://apps.apple.com/es/app/yepexpress/id6630366971" target="_blank" class="icon-img">
+        <img src="https://play-lh.googleusercontent.com/14NNrQ0q0aWezAUyZDBfnBFDqtQDvGZwr-UspjNp_MMab9lcrGZ8VzD0zAuoj3-9ZcLXYgNI_rL8hSoLy0VxLt0" alt="yepexpress"> 
+        <h2>YepExpress</h2></a>
+        <li>Este es igual que Hacoo. Para comprar es igual y a traves del mismo grupo, pero en esta aplicacion es solo para zapatillas de marca (Nike, Jordan, Adidas, etc...).</li>
+    </ul>
+
+    <div class="tip">
+      💡 SIEMPRE mira que el producto este bien de precio y sea buena calidad y se venda bien en el mercado. Consulta conmigo para saber sobre el producto.
+    </div>
+  </div>
+
+  <!-- PERFIL -->
+  <div class="card">
+    <div class="section-title">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="7" r="4"/>
+        <path d="M5.5 21a6.5 6.5 0 0 1 13 0"/>
+      </svg>
+      <h2>Perfil</h2>
+    </div>
+
+    <ul>
+      <li>Foto clara y real.</li>
+      <li>Descripción no es muy importante pero puedes poner algo como: Vendo productos streetwear nuevos y en perfecto estado con envio rapido, etc... Inventate algo. </li>
+      <li>Responde rápido a mensajes y mira a ver las ofertas quw te hace la gente, siempre regatean.</li>
+    </ul>
+  </div>
+
+  <!-- PUBLICAR -->
+  <div class="card">
+    <div class="section-title">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="4" y="4" width="16" height="16"/>
+        <path d="M8 8h8"/>
+        <path d="M8 12h8"/>
+        <path d="M8 16h5"/>
+      </svg>
+      <h2>Publicar productos</h2>
+    </div>
+
+    <ul>
+      <li>Fotos con buena luz y fondo neutro. (Fondo liso, de madera, un suelo blanco, etc.. Algo asi)</li>
+      <li>Describe defectos si los hay. (No deberia por que son nuevos, pero por si acaso ya que vinted sino te denuncia)</li>
+      <li>Las fotos deben ser muy buenas. Cada producto requiere diferentes fotos. Te dare ejemplos de fotos de sudaderas, zapatillas, etc...</li>
+      <li>Debes enseñar todos los detalles llamativos del producto. Logos bordados, logos en partes de atras, o cosas reflectantes, etc...Lo que llama la atencion en ese producto. Recuerda que la priera foto siempre debe ser una foto basica de como se ve el producto, y el resto haces foto a los detalles. IMPORTANTE: Las zapatillas debes subir foto de la zapatilla por debajo, interior de la zapatilla y la etiqueta de la lengueta (aun que sea falsa igualmente pasan la verificacion).
+      </li>
+      <li>Si tu producto es falso (que normalmente lo sera) nunca pongas "Nuevo con etiquetas" en el estado del producto. Mejor selecciona la opcion de "Nuevo sin etiquetas" ya que no tenemos facturas y no queremos denuncias. </li>
+      <li>Si vendes un producto de marca y te preguntan si es real, normalmente deberias decir que no pero que es una replica exacta y con los mismos materiales sin ninguna diferencia con el oriignal. Pero si son de marcas poco conocidas como Corteiz, Mertra, etc.. puedes decir que si son reales. Si te preguntan por factura: no tienes, fue un regalo.</li>
+    </ul>
+
+    <div class="tip">
+      Enserio, las fotos lo son TODO. Lo que vendes ya esta por todos lados en vinted, pero si tienes una foto buenisima y profesional, vas a venderlo y los demas no, incluso si esta mas baratos.
+    </div>
+  </div>
+
+  <!-- NEGOCIACIONES -->
+  <div class="card">
+    <div class="section-title">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 12h10"/>
+        <path d="M16 7v4"/>
+        <path d="M8 13v4"/>
+      </svg>
+      <h2>Negociaciones</h2>
+    </div>
+
+    <ul>
+      <li>Si quieres vedner un producto a 100€, ponlo a 115€. SIEMPRE vana  regatear, y asi cuando regateen se va a quedar en el precio que quieres, pero que no sea muy excesivo.</li>
+      <li>No aceptes ofertas tontas solo por querer vender rapido a no ser que lleves muhco con el producto. Aun que ganes poco beneficio, siempre sera beneficio.</li>
+      <li>Sé educado escribiendo, nunca insultes y si alguien te esta insultando o vacilando, bloquea y ya.</li>
+    </ul>
+  </div>
+
+  <!-- PROBLEMAS -->
+  <div class="card">
+    <div class="section-title">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 8v5"/>
+        <circle cx="12" cy="16" r="1"/>
+      </svg>
+      <h2>Problemas (productos falsos o rotos)</h2>
+    </div>
+
+    <ul>
+      <li>Si cuando a alguien le llega a su casa un producto y abre una disputa con vinted por que el producto es falso, acepta la devolucion y dale a la opcion de que el mismo pague por el envio de la devolucion. Ahi se ve obligado a pagar el envio y tu recuperas el producto, y si no lo envia entonces te daran el dinero. Si el te escribe por que el producto es falso, tu di que te lo regalarin y que estas seguro de que es real, nada mas.</li>
+      <li>Siempre grabate envolviendo los productos, por si te intentan estafar y dicen que el paquete no llego, pues tu tienes pruebas.</li>
+      <li>Para enviar paquetes es muy sencillo, contacta conmigo y y te enseñare en tu primera venta.</li>
+    </ul>
+
+    <div class="tip">
+      ⚠️ Si alguien te dice que le canceles el pedido cuando ya lo ha pagado, no lo hagas. Vinted te dara una mala valoracion automatica.
+      PORFAVOR CUALQUIER COSA RARA QUE NO SEPAS, CONTACTA CONMIGO.
+    </div>
+  </div>
+
+  <div class="footer">
+    Documento guía para tutorial de ventas en Vinted
+  </div>
+
+</div>
+
+</body>
+</html>
